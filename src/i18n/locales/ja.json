@@ -145,5 +145,9 @@
     "keyTraceDetail": "{{round}}番目の痕跡",
     "arrested": "逮捕！",
     "nothing": "なし"
+  },
+  "links": {
+    "lab": "ほかのゲーム・ツール（Ted App Lab）",
+    "follow": "つくった人をフォロー（X）"
   }
 }

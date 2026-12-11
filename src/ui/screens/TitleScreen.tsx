@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { version } from '../../../package.json'
 import { useAppStore } from '../../store/appStore'
 import { Button } from '../Button'
+import { ExternalLinks } from '../ExternalLinks'
 import { SettingsIcon } from '../icons'
 import { TitleDemo } from './TitleDemo'
 
@@ -49,6 +50,9 @@ export function TitleScreen() {
         <SettingsIcon />
         {t('title.settings')}
       </Button>
+      <div className="mt-4">
+        <ExternalLinks from="title" />
+      </div>
     </main>
   )
 }

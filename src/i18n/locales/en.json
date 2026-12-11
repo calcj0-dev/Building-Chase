@@ -145,5 +145,9 @@
     "keyTraceDetail": "Trace #{{round}}",
     "arrested": "ARRESTED!",
     "nothing": "None"
+  },
+  "links": {
+    "lab": "More games & tools (Ted App Lab)",
+    "follow": "Follow the creator on X"
   }
 }

@@ -4,6 +4,7 @@ import { useAppStore } from '../../store/appStore'
 import { useGameStore } from '../../store/gameStore'
 import { useSettingsStore } from '../../store/settingsStore'
 import { Button } from '../Button'
+import { ExternalLinks } from '../ExternalLinks'
 import { Board } from '../game/Board'
 
 /** リザルト / 答え合わせ: 勝敗、決着の理由、逃亡者が辿った全ルート */
@@ -60,6 +61,9 @@ export function ResultScreen() {
         <div className="hidden grid-cols-2 gap-2 landscape:grid">
           <ResultButtons />
         </div>
+        <div className="hidden landscape:block">
+          <ExternalLinks from="result" />
+        </div>
       </div>
 
       <section className="bc-card flex flex-col gap-2 rounded-2xl p-3 landscape:col-start-2 landscape:row-start-1">
@@ -83,6 +87,9 @@ export function ResultScreen() {
 
       <div className="grid grid-cols-2 gap-2 landscape:hidden">
         <ResultButtons />
+      </div>
+      <div className="landscape:hidden">
+        <ExternalLinks from="result" />
       </div>
     </main>
   )

@@ -26,3 +26,8 @@ export function trackGameEnd(side: HumanSide, cpuLevel: CpuLevel, winner: Role, 
     humanWon: side === 'both' ? 'none' : String(side === winner),
   })
 }
+
+/** 外部リンク（アプリ集 / X）のクリック */
+export function trackLinkClick(target: 'lab' | 'follow', from: 'title' | 'result') {
+  track('link_click', { target, from })
+}
